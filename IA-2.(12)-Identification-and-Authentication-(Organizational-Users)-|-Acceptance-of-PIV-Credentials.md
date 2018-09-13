@@ -1,5 +1,3 @@
-# IA-2.(12) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials
-
 ## How to
 
 TBD
