@@ -14,5 +14,5 @@ PIV Card Implementation
 
 ## Controls How-to
 
-IA
-[IA-2.(12) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials](IA-2.(12) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials)
+### IA - Identification and Authentication
+[IA-2.(12)] Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials
