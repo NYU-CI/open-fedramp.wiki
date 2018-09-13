@@ -15,4 +15,5 @@ PIV Card Implementation
 ## Controls How-to
 
 ### IA - Identification and Authentication
-[IA-2.(12)](IA-2.(12) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials
+
+[IA 2.(12) Identification and Authentication (Organizational Users) | Acceptance of PIV Credentials](https://github.com/Coleridge-Initiative/open-fedramp/wiki/IA-2.(12)-Identification-and-Authentication-(Organizational-Users)-%7C-Acceptance-of-PIV-Credentials)
